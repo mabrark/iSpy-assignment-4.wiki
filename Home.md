@@ -21,6 +21,13 @@
 
 **For iSpy**, a privacy-focused company that prioritizes user security and data protection, the right open-source license would balance transparency, community contributions, and strong protections against misuse. Here are three license options to consider, each with its own advantages:</p>
 <h1 id="License">License:</h1>
+### License Recommendation(for iSpy):
+
+**Given iSpy’s** focus on privacy and security, GPL v3 or MPL 2.0 would likely align best with its mission. GPL v3 is ideal for maximizing transparency and collaboration, ensuring that all derivative privacy tools remain open-source. MPL 2.0 offers a more flexible middle-ground, still protecting core code while being enterprise-friendly if iSpy wants to reach a broader audience.
+
+Both licenses emphasize user protection and trust, aligning well with iSpy’s goals for secure, privacy-focused software.
+
+
 [License](https://github.com/mabrark/iSpy-assignment-4/blob/main/LICENSE)
 <h1 id="Reasoning">Reasoning:</h1>
 <p>Choosing the GNU General Public License v3.0 (GPL-3.0) for your project means you're committed to maintaining the principles of open-source software, with a focus on user freedom, transparency, and collaboration. Here are a few key reasons why GPL-3.0 is a strong choice for a project like iSpy:
