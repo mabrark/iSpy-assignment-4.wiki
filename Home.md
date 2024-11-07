@@ -4,7 +4,7 @@
 <h1 id="Introduction">Introduction:</h1>
 <p>iSpy Software Company is an innovative technology firm specializing in developing state-of-the-art surveillance and security software solutions for both private and corporate clients. Founded on the principle of providing intelligent, secure, and customizable monitoring systems, iSpy combines advanced AI technology, intuitive interfaces, and robust data encryption to ensure reliable and seamless security management. Our product suite includes real-time video monitoring, facial recognition, motion detection, and data analytics tools that allow users to safeguard their environments effectively. With a strong focus on privacy and user control, iSpy is dedicated to empowering clients to monitor, protect, and respond to security threats with unparalleled accuracy and efficiency. Whether for corporate security needs or personal use, iSpy delivers peace of mind through innovation</p>
 <h1 id="License">License:</h1>
-<a href="License">[license](https://github.com/mabrark/iSpy-assignment-4/blob/main/LICENSE)</a>
+[license](https://github.com/mabrark/iSpy-assignment-4/blob/main/LICENSE)
 <h1 id="Reasoning">Reasoning:</h1>
 <p>Choosing the GNU General Public License v3.0 (GPL-3.0) for your project means you're committed to maintaining the principles of open-source software, with a focus on user freedom, transparency, and collaboration. Here are a few key reasons why GPL-3.0 is a strong choice for a project like iSpy:
 
